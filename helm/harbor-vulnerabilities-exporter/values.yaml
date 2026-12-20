@@ -4,7 +4,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/zystem/harbor-vulnerabilities-exporter
   pullPolicy: IfNotPresent
-  tag: ""
+  tag: "@sha256:0a4f26d8d1606e6e66e9fa707de55b325ca67c71641ea941921dcda96b3387e3"
 imagePullSecrets: []
 
 nameOverride: ""

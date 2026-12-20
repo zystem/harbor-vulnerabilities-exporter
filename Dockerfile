@@ -1,4 +1,4 @@
-FROM nimlang/nim:2.2.4-alpine AS builder
+FROM nimlang/nim:2.2.4-alpine@sha256:47a9afd5e2d02f6a48fa13235462cb7356c4a04f7705689829f15b29d3fd8c4b AS builder
 
 WORKDIR /src
 
@@ -16,7 +16,7 @@ RUN mkdir -p /out \
     && nimble buildExporter \
     && cp build/harbor-vulnerabilities-exporter /out/harbor-vulnerabilities-exporter
 
-FROM alpine:3.24
+FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
 
 RUN apk add --no-cache ca-certificates curl
 
